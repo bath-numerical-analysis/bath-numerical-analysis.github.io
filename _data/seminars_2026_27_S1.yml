@@ -80,12 +80,12 @@
   speaker: Veronica Raffetto (University of Bath)
   url: https://samba.ac.uk/student/veronica-raffetto/
   zoom: 1
-  title: TBC
-  abstract:
+  title: On the global convergence of particle methods for optimisation over measures
+  abstract: Many optimisation problems in inverse problems and machine learning can be formulated over spaces of probability measures. Particle methods approximate the unknown measure by a finite sum of Dirac masses and optimise the particle positions by gradient descent. In continuous time, the induced evolution of the empirical measure can be interpreted as a Wasserstein gradient flow. This viewpoint can be used to identify conditions ensuring that, whenever the flow converges, its limit is a global minimiser, despite the non-convexity of the particle parametrisation. Building on earlier work analysing these dynamics for a class of problems that includes the training of infinitely wide shallow neural networks, we extend this framework to study global convergence for an imaging inverse problem regularised by an infinite infimal convolution functional. This regulariser represents the image to be reconstructed as a combination of components and allows the regularisation of each component to be chosen from a continuously parametrised family. It thereby generalises classical infimal convolution beyond a fixed finite collection of regularisers, providing greater modelling flexibility.
 
 - date: 11 Dec 2026
   speaker: Ben Dutton (University of Bath)
   url: https://samba.ac.uk/student/ben-dutton/
   zoom: 1
-  title: TBC
-  abstract:
+  title: Multi-Fidelity Gaussian Process Emulation of Proton Therapy Dose under Material Uncertainty
+  abstract: In proton beam therapy, protons deposit most of their dose in a sharp peak just before they stop, sparing the healthy tissue beyond the tumour. This makes it well suited to tumours near vulnerable organs. Where this peak lands depends on tissue properties such as density and composition, which are only known approximately. Answering clinical questions such as “what is the probability that an organ receives more dose than a certain tolerance?” means propagating this uncertainty through to the calculated dose, which involves many simulations. Monte Carlo simulation is the gold-standard for accuracy, but it is too computationally expensive to repeat for such many-query tasks, which leaves a gap in adaptive planning and other iterative workflows.<br><br> In this talk, we build Gaussian process surrogates for the dose of a simplified analytic model, adapted to respect known physical constraints such as non-negativity. The aim is an accurate emulator that reports calibrated uncertainty. The analytic model neglects some physics, so we then correct it with a small number of high-fidelity Monte Carlo simulations. For the expected dose under material uncertainty, the corrected model reaches the accuracy of plain Monte Carlo within a fraction of the simulations.
